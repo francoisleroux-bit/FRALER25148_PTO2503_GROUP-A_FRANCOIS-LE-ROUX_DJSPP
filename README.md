@@ -167,10 +167,6 @@ The app uses one global audio player at a time (single active source).
 
 ---
 
-## Presentation
-
-https://www.veed.io/view/52f613ce-28f5-4756-8340-29714ad4d3cc?source=editor&panel=share
-
 ## Summary
 
 NoSkip is a full responsive podcast browsing + listening app with:
